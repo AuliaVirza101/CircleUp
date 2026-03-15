@@ -4,6 +4,7 @@ import '../../features/auth/presentation/pages/onboarding_page.dart';
 import '../../features/auth/presentation/pages/login_page.dart';
 import '../../features/goal/presentation/pages/home_page.dart';
 import '../../features/circle/presentation/pages/circle_feed_page.dart';
+import '../../features/goal/presentation/pages/create_goal_page.dart';
 
 class AppPages {
   static final pages = [
@@ -25,6 +26,11 @@ class AppPages {
       name: Routes.CIRCLE_FEED,
       page: () => const CircleFeedPage(),
       transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Routes.CREATE_GOAL,
+      page: () => const CreateGoalPage(),
+      transition: Transition.downToUp,
     )
   ];
 }

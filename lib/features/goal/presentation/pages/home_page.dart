@@ -47,7 +47,7 @@ class HomePage extends StatelessWidget {
         ),
       ),
       floatingActionButton: FloatingActionButton.extended(
-        onPressed: controller.goToCreateGoal,
+        onPressed: () => Get.toNamed(Routes.CREATE_GOAL),
         backgroundColor: AppColors.primary,
         foregroundColor: AppColors.textPrimary,
         elevation: 4,
