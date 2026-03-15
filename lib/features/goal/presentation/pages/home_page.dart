@@ -62,8 +62,9 @@ class HomePage extends StatelessWidget {
       title: const Text('CircleUp'),
       actions: [
         IconButton(
-          icon: const Icon(Icons.notifications_none_rounded),
-          onPressed: () {},
+          icon: const Icon(Icons.group_rounded),
+          color: AppColors.primaryDark,
+          onPressed: () => Get.toNamed(Routes.CIRCLE_FEED),
         ),
         const Padding(
           padding: EdgeInsets.only(right: 24, left: 8),
