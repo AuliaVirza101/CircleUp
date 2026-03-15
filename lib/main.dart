@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'core/theme/app_theme.dart';
+import 'core/routes/app_routes.dart';
+import 'core/routes/app_pages.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -16,21 +18,8 @@ class CircleUpApp extends StatelessWidget {
       title: 'CircleUp',
       theme: AppTheme.lightTheme,
       debugShowCheckedModeBanner: false,
-      home: Scaffold(
-        body: Center(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              const Text('CircleUp UI Init', style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold)),
-              const SizedBox(height: 16),
-              ElevatedButton(
-                onPressed: () {},
-                child: const Text('Start Meow!'),
-              )
-            ],
-          ),
-        ),
-      ),
+      initialRoute: Routes.ONBOARDING,
+      getPages: AppPages.pages,
     );
   }
 }
