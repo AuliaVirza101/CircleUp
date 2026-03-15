@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
   <img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Riverpod-0553B1?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/GetX-4A154B?style=for-the-badge&logo=dart&logoColor=white" />
 </p>
 
 ---
@@ -35,10 +35,10 @@
 | Layer | Technology |
 |-------|-----------|
 | **Frontend** | Flutter (iOS, Android, Web) |
-| **State Management** | Riverpod (`flutter_riverpod`) |
+| **State Management** | GetX (`get`) |
 | **Backend** | Firebase (Auth, Firestore, FCM) |
 | **AI** | Gemini API |
-| **Local Database** | Isar Database |
+| **Local Database** | SQLite (sqflite) |
 | **Architecture** | Clean Architecture + Feature-First |
 
 ---
