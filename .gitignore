@@ -68,3 +68,5 @@ doc/api/
 *.pyc
 *.class
 *.jar
+
+portfolio_description.md
